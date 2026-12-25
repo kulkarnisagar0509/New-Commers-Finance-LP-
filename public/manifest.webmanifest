@@ -1,0 +1,23 @@
+{
+  "name": "Newcomer Finance",
+  "short_name": "Newcomer",
+  "description": "The secure digital ecosystem for Canadian education finance — connecting students, recruitment partners, and administrators through one trusted platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#082B67",
+  "theme_color": "#082B67",
+  "icons": [
+    {
+      "src": "/logo-square.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
